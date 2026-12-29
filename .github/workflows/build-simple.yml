@@ -35,7 +35,6 @@ jobs:
       - name: Clean Install Dependencies
         run: |
           rm -rf node_modules
-          rm -rf yarn.lock
           yarn install
 
       - name: Clear All Caches
